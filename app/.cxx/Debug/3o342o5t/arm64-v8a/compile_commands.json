@@ -1,0 +1,12 @@
+[
+{
+  "directory": "C:/Users/shiva/Downloads/HelloCApp/app/.cxx/Debug/3o342o5t/arm64-v8a",
+  "command": "C:\\Users\\shiva\\AppData\\Local\\Android\\Sdk\\ndk\\26.1.10909125\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=C:/Users/shiva/AppData/Local/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dhelloclib_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\helloclib.dir\\native-lib.c.o -c C:\\Users\\shiva\\Downloads\\HelloCApp\\app\\src\\main\\cpp\\native-lib.c",
+  "file": "C:\\Users\\shiva\\Downloads\\HelloCApp\\app\\src\\main\\cpp\\native-lib.c"
+},
+{
+  "directory": "C:/Users/shiva/Downloads/HelloCApp/app/.cxx/Debug/3o342o5t/arm64-v8a",
+  "command": "C:\\Users\\shiva\\AppData\\Local\\Android\\Sdk\\ndk\\26.1.10909125\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=C:/Users/shiva/AppData/Local/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dhelloclib_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\helloclib.dir\\game-logic.c.o -c C:\\Users\\shiva\\Downloads\\HelloCApp\\app\\src\\main\\cpp\\game-logic.c",
+  "file": "C:\\Users\\shiva\\Downloads\\HelloCApp\\app\\src\\main\\cpp\\game-logic.c"
+}
+]

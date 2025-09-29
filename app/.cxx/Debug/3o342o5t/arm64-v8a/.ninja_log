@@ -1,0 +1,8 @@
+# ninja log v5
+18	144	7802710047493699	CMakeFiles/helloclib.dir/game-logic.c.o	6c3a357d96f4090f
+1	150	7802710047539553	CMakeFiles/helloclib.dir/native-lib.c.o	9bd263cc9c386761
+7	71	7802738829892621	CMakeFiles/helloclib.dir/game-logic.c.o	6c3a357d96f4090f
+2	56	7802741230782054	CMakeFiles/helloclib.dir/native-lib.c.o	9bd263cc9c386761
+5	59	7802741230819482	CMakeFiles/helloclib.dir/game-logic.c.o	6c3a357d96f4090f
+59	140	7802741231566285	C:/Users/shiva/Downloads/HelloCApp/app/build/intermediates/cxx/Debug/3o342o5t/obj/arm64-v8a/libhelloclib.so	c599655820d12b67
+0	9	0	clean	d391b4bd896be3bb
